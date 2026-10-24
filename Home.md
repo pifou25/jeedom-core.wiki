@@ -11,6 +11,7 @@ Liste des branches et leur contenu
 * phpdoc = workflow pour générer la doc php dans Github Pages (3 commits) (génère la branche gh-pages)
 * feat/ArrayAccess = objet ArrayAccess remplace un tableau global de config
 
+* feat/dockerfile_copy_develop = MR [#3274 sur jeedom/core](https://github.com/jeedom/core/pull/3274)
 * feat/JsonRPC = tests PHPUnit concernant l'API JsonRPC
 * feat/git_repo2 **DRAFT**: utilisation de gitlab ou repo autre que github
 * feat/restore_on_start **DRAFT**: automatic restore si un backup existe dans /backup
