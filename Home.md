@@ -8,7 +8,7 @@ Liste des branches et leur contenu
 * feat/ErrorHandler = un gestionnaire d'erreur personnalisé
 * feat/swagger-ui = swagger-ui accessible en local dans /doc
 * fix/docker_build: init.sh et Dockerfile améliorations sur le build
-* phpdoc = workflow pour générer la doc php dans Github Pages (3 commits) (génère la branche gh-pages)
+* phpdoc = workflow pour générer la doc php dans Github Pages (génère la branche gh-pages)
 * feat/ArrayAccess = objet ArrayAccess remplace un tableau global de config
 
 * feat/dockerfile_copy_develop = MR [#3274 sur jeedom/core](https://github.com/jeedom/core/pull/3274)
