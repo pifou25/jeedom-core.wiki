@@ -15,5 +15,6 @@ Liste des branches et leur contenu
 * feat/JsonRPC = tests PHPUnit concernant l'API JsonRPC
 * feat/git_repo2 **DRAFT**: utilisation de gitlab ou repo autre que github
 * feat/restore_on_start **DRAFT**: automatic restore si un backup existe dans /backup
-* feat/phpstan: ajoute un workflow de TU PHP
+* feat/integrated_phpunit = workflow phpunit.yml (php-actions/phpunit@v4) + plusieurs class test php
+* feat/phpstan: ajoute un workflow phpstan.yaml (run phpstan from /vendor)
 * feat/phpstan_baseline: dépendance phpstan dans Composer et test d'intégration de la baseline
